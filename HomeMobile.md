@@ -1,1 +1,1 @@
-Welcome to the PunchersCat wiki!
+ Utilizamos TextView, Imagebuttons, buttons para cada activity, algumas colocamos background com uma imagem de fundo relacionada e outras só mudamos somente a cor. Para transitar de uma activity para outra utilizamos o Onclick nos botões para ir e voltar a activity. Está tudo documentado em Strings. Colocamos HW em um imagebutton para abrir o google maps e mostrar uma cidade relacionada a um cenário do jogo.
